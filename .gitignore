@@ -8,6 +8,7 @@
 
 # 특정 확장자 제외
 *.txt
+calc.py
 
 .ipynb_checkpoints
 */.ipynb_checkpoints/*
